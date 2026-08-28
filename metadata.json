@@ -1,0 +1,6 @@
+{
+  "name": "Detect and Report",
+  "description": "Asistente virtual oficial para la gestión de objetos perdidos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
